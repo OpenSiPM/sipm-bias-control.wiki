@@ -20,12 +20,16 @@ Step 4:  (Windows only)  Install the libusbK driver for the ST-Link using Zadi
 
 Step 5:  Download the bootloader binary:  https://github.com/OpenSiPM/sipm-bias-control/blob/master/firmware/bootloader/bootloader.bin
 
-Step 6:  Plug in the ST-Link and hook the CLK, DIO, GND and RST pins on the ST-Link to the matching pins on the back of the Bias Generator or the Pogo pins on the front.
+Step 6:  Plug in the ST-Link and hook the CLK, DIO, GND and RST pins on the ST-Link to the matching pins on the back of the bias board or the Pogo pins on the front, whichever are more convenient.
 
-Step 7:  Use Adalink to install the bootloader.  From the adalink folder, run "python adalink.py -v atsamd21g18 -p stlink -b bootloader.bin 0".  The device should reboot and then show up as a "Trinket M0". 
+Step 7:  Use Adalink to install the bootloader.  From the adalink folder, run "python adalink.py -v atsamd21g18 -p stlink -b bootloader.bin 0".  The device should reboot and then show up as a "Trinket M0". Occasionally you may have to run this command twice to get it to recognize the device.
 
-### Setting up the Arduino development tools
+## Setting up the Arduino development tools
 
 Download the Arudino development platform.  Then install the adafruit board support package:  https://learn.adafruit.com/adafruit-arduino-ide-setup/arduino-1-dot-6-x-ide
 
 Finally, from the board manager, install the "Adafruit SAMD boards" package.  At this point you should be able to select "Adafruit Trinket M0+" as your board, compile sketches and run them on the bias generator. 
+
+## Updating the code
+
+At this point, you can select the appropriate com port in the Arduino software, compile and upload.  The ST-Link programmer is only required if you corrupt the Arduino bootloader.
