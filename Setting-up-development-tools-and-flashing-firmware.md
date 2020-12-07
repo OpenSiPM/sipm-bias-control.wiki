@@ -1,0 +1,31 @@
+# Firmware installation
+
+Installing firmware is a two stage process.  First you must install a bootloader, and then install the Arudino scketch used to control the bias generator.
+
+## Installing the bootloader
+
+Flashing the bootloader requires an ST-Link V2 programmer.  You can buy these inexpensively online:  https://www.amazon.com/gp/product/B00RYVLN4U/
+
+### Setting up Adafruit Adalink to use the ST-Link
+
+Unfortunately, this is complex on Windows. Adalink requires OpenOCD and python, so you'll need those both in addition to a libusb driver.
+
+Step 1:  Install python. There is a binary Windows/Mac release for Adalink, but it is ancient and doesn't support our device, so you need to run from Python.
+
+Step 2:  Install OpenOCD 0.9.0   Go here: https://github.com/adafruit/Adafruit_Adalink#install-openocd
+
+Step 3:  Download Adalink python source from the above link. 
+
+Step 4:  (Windows only)  Install the libusbK driver for the ST-Link using Zadig.  Go here and follow the directions:  https://github.com/pbatard/libwdi/wiki/Zadig
+
+Step 5:  Download the bootloader binary:  https://github.com/OpenSiPM/sipm-bias-control/blob/master/firmware/bootloader/bootloader.bin
+
+Step 6:  Plug in the ST-Link and hook the CLK, DIO, GND and RST pins on the ST-Link to the matching pins on the back of the Bias Generator or the Pogo pins on the front.
+
+Step 7:  Use Adalink to install the bootloader.  From the adalink folder, run "python adalink.py -v atsamd21g18 -p stlink -b bootloader.bin 0".  The device should reboot and then show up as a "Trinket M0". 
+
+### Setting up the Arduino development tools
+
+Download the Arudino development platform.  Then install the adafruit board support package:  https://learn.adafruit.com/adafruit-arduino-ide-setup/arduino-1-dot-6-x-ide
+
+Finally, from the board manager, install the "Adafruit SAMD boards" package.  At this point you should be able to select "Adafruit Trinket M0+" as your board, compile sketches and run them on the bias generator. 
