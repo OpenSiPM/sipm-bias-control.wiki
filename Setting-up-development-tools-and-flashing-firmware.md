@@ -12,9 +12,9 @@ Unfortunately, this is complex on Windows. Adalink requires OpenOCD and python, 
 
 Step 1:  Install Python 2.7.x. There is a binary Windows/Mac release for Adalink, but it is ancient and doesn't support our device, so you need to run from Python. Check if you have the correct Python version installed by running 'python --version' in command line.
 
-Step 2:  Install OpenOCD 0.9.0   Go here: https://github.com/adafruit/Adafruit_Adalink#install-openocd
+Step 2:  Install OpenOCD 0.9.0 (https://github.com/OpenSiPM/sipm-bias-control/blob/master/openocd-0.9.0.zip)
 
-Step 3:  Download Adalink python source from the above link. 
+Step 3:  Download Adalink python source from here: https://github.com/adafruit/Adafruit_Adalink
 
 Step 4:  (Windows only)  Install the libusbK driver for the ST-Link using Zadig.  Go here and follow the directions:  https://github.com/pbatard/libwdi/wiki/Zadig
 
