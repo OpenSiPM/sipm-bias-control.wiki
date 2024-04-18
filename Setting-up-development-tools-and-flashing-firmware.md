@@ -10,7 +10,7 @@ Flashing the bootloader requires an ST-Link V2 programmer.  You can buy these i
 
 Unfortunately, this is complex on Windows. Adalink requires OpenOCD and python, so you'll need those both in addition to a libusb driver.
 
-Step 1:  Install python. There is a binary Windows/Mac release for Adalink, but it is ancient and doesn't support our device, so you need to run from Python.
+Step 1:  Install Python 2.7.x. There is a binary Windows/Mac release for Adalink, but it is ancient and doesn't support our device, so you need to run from Python. Check if you have the correct Python version installed by running 'python --version' in command line.
 
 Step 2:  Install OpenOCD 0.9.0   Go here: https://github.com/adafruit/Adafruit_Adalink#install-openocd
 
