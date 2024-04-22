@@ -12,15 +12,17 @@ Unfortunately, this is complex on Windows. Adalink requires OpenOCD and python, 
 
 Step 1:  Install Python 2.7.x. There is a binary Windows/Mac release for Adalink, but it is ancient and doesn't support our device, so you need to run from Python. Check if you have the correct Python version installed by running 'python --version' in command line.
 
-Step 2:  Install OpenOCD 0.9.0 (https://github.com/OpenSiPM/sipm-bias-control/blob/master/openocd-0.9.0.zip)
+Step 2:  You might need to install click for Python 2.7 using pip (i.e. pip install -U click). Make sure you are using pip associated with Python 2.7 and that it downloads click 7.1.2.
 
-Step 3:  Download Adalink python source from here: https://github.com/adafruit/Adafruit_Adalink
+Step 3:  Install OpenOCD 0.9.0 (https://github.com/OpenSiPM/sipm-bias-control/blob/master/openocd-0.9.0.zip)
 
-Step 4:  (Windows only)  Install the libusbK driver for the ST-Link using Zadig.  Go here and follow the directions:  https://github.com/pbatard/libwdi/wiki/Zadig
+Step 4:  Download Adalink python source from here: https://github.com/adafruit/Adafruit_Adalink
 
-Step 5:  Download the bootloader binary:  https://github.com/OpenSiPM/sipm-bias-control/blob/master/firmware/bootloader/bootloader.bin
+Step 5:  (Windows only)  Install the libusbK driver for the ST-Link using Zadig.  Go here and follow the directions:  https://github.com/pbatard/libwdi/wiki/Zadig
 
-Step 6:  Plug in the ST-Link and hook the CLK, DIO, GND and RST pins on the ST-Link to the matching pins on the back of the bias board or the Pogo pins on the front, whichever are more convenient.
+Step 6:  Download the bootloader binary:  https://github.com/OpenSiPM/sipm-bias-control/blob/master/firmware/bootloader/bootloader.bin
+
+Step 7:  Plug in the ST-Link and hook the CLK, DIO, GND and RST pins on the ST-Link to the matching pins on the back of the bias board or the Pogo pins on the front, whichever are more convenient.
 
 Step 7:  Use Adalink to install the bootloader.  From the adalink folder, run "python adalink.py -v atsamd21g18 -p stlink -b bootloader.bin 0".  The device should reboot and then show up as a "Trinket M0". Occasionally you may have to run this command twice to get it to recognize the device.
 
