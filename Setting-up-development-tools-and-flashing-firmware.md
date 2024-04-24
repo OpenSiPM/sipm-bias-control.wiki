@@ -30,9 +30,11 @@ Step 7:  Use Adalink to install the bootloader.  From the adalink folder, run 
 
 Download the Arudino development platform.  Then install the Adafruit board support package:  https://learn.adafruit.com/adafruit-arduino-ide-setup/arduino-1-dot-6-x-ide
 
-From the board manager in the Arduino IDE, install an older version (1.7.3) of the "Adafruit SAMD boards" package. 
+From the board manager in the Arduino IDE, install the "Adafruit SAMD boards" package. 
+
 Also from the Arduino IDE, go to Tools>ManageLibraries, then find and install "FlashStorage".
-Finally, download https://github.com/akuma6099/MCP47FEB and put this in your Arduino libraries folder.
+
+Finally, download https://github.com/allantdrh/MCP47FEB/tree/main and put this in your Arduino libraries folder.
 
 At this point you should be able to select "Adafruit Trinket M0+" as your board, compile sketches and run them on the bias generator. 
 
