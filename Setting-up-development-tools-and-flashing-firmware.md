@@ -1,6 +1,6 @@
 # Firmware installation
 
-Installing firmware is a two stage process.  First you must install a bootloader, and then install the Arudino scketch used to control the bias generator.
+Installing firmware is a two stage process.  First you must install a bootloader, and then install the Arduino sketch used to control the bias generator.
 
 ## Installing the bootloader
 
