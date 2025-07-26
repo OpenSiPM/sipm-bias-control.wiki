@@ -40,13 +40,21 @@ L1 = 0.27uH, R5 = 4.3 Ohms, R23 = 43 Ohms.
 
 Similar to the xx25 but with larger SPADs giving roughly 50% QE.
 
-S14160-XX15
+# S14160-XX15
 
 ![image](https://github.com/OpenSiPM/sipm-bias-control/assets/16110774/6534ff87-44c1-4473-a9dd-a24434268538)
 
 L1 = 0.033uH, R5 = 2.7 Ohms, R23 = 33.
 
 Blue enhanced, high dynamic range SPADs.  Ignore the FM radio signal on the spectrum analyzer.  
+
+# S13360-XX50
+
+![s13360-3050-160nH-4 7ohm-43ohm](https://github.com/user-attachments/assets/69b8218d-bcc5-4ca6-ba55-202eb700a60d)
+
+L1 = 0.16uH, R5 = 4.7ohm, R23 = 43ohm
+
+Blue enhanced, high sensitivity SPADs.  
 
 # PZC determination
 
